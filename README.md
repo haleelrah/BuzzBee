@@ -1,4 +1,4 @@
-# Music Player Widget
+ls# Music Player Widget
 
 A GTK3-based GUI music player that loads and plays MP3 files from a local directory.
 
@@ -83,3 +83,6 @@ music-player-widget/
 - Place .mp3 files in `./music/` directory before running
 - The player runs audio playback in a background thread to keep UI responsive
 - Playback stops when a new track is selected or the app closes
+
+to be continued
+
